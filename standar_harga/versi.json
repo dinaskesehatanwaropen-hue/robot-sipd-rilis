@@ -1,8 +1,8 @@
 {
-  "tanggal": "2026-12-12",
-  "sha256": "f8e8fc077a4007acb35e8ba16205274ead6dca101e1530545974b67c7ed6372c",
+  "tanggal": "2026-12-16",
+  "sha256": "04551910d5bb53edf75baaf28186ec0f17dac199332bfb0b7bf85f2e3c2740e2",
   "file": "standar_harga/Cari_Standar_Harga.html",
-  "jumlah": 16467,
-  "catatan": "Standar harga TA 2027 Kab. Waropen 12 Desember 2026 (SSH, SBU, HSPK, ASB)",
-  "sig": "ekIsGhTK5HU_YZsVOISUc6cqTv0oRyXCOdoK9kHzkQF9BdIzoaRmrtRjojLhWz5vxX0bUDjIPAL1Bjt5jAqZBg"
+  "jumlah": 16549,
+  "catatan": "Standar harga TA 2027 Kab. Waropen 16 Desember 2026 (SSH, SBU, HSPK, ASB)",
+  "sig": "X9wPWfgIWKs_V0YTf5pmOJCXt20OeLfTPgYucaDZzHiM6uIFsbirC_3EnA8VV2qrIiEBAdfLaZrpnNMYnkIPCA"
 }
