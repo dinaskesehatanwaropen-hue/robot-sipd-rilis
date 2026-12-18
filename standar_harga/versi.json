@@ -1,8 +1,8 @@
 {
-  "tanggal": "2026-12-18",
-  "sha256": "fd0bf71703a9791fb8eef24be7a4aa7ecbf02b50643c419189446e43906ee913",
+  "tanggal": "2026-12-19",
+  "sha256": "9e8dd97625bd8d83eef1336b19773f21ff12aa299e2776310bc5f72e31f54083",
   "file": "standar_harga/Cari_Standar_Harga.html",
-  "jumlah": 16601,
-  "catatan": "Versi terbaru Bro dan Besti",
-  "sig": "zkZ-Q9H-75pv-has2HCookkljh58MmcuJd-1N7NFgIp-ywkHrDtut00rujPDpwIoxcKuRgyjLLvd9arhSUSFAw"
+  "jumlah": 16746,
+  "catatan": "Standar Harga Terbaru",
+  "sig": "2iapx3mntOKDDdPtiu1-SVFp743U_crs8bxqion9FUECA82tb8BQsJufkzaNwbPbQnrtZqkgzyMu8ibLeInqCA"
 }
